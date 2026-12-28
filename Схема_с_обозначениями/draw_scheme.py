@@ -5,7 +5,7 @@
 
 Запуск (из любой папки):
     python draw_scheme.py
-        берёт new.jpg рядом со скриптом, пишет "plan.jpg" туда же
+        берёт source.jpg рядом со скриптом, пишет "plan.jpg" туда же
     python draw_scheme.py <исходный рисунок> <куда сохранить>
 
 Нужен Pillow:  pip install pillow
@@ -382,7 +382,7 @@ def draw_all(im):
 
 
 def main():
-    base = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'new.jpg')
+    base = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'source.jpg')
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'plan.jpg')
     if not os.path.exists(base):
         raise SystemExit('Нет файла: %s' % base)
